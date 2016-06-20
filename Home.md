@@ -1,4 +1,4 @@
-Welcome to the mathCognition_RAM wiki!
+# Welcome to the mathCognition_RAM wiki!
 
 
 Usage for the **genTrainExp**:
