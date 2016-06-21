@@ -5,7 +5,7 @@
 
 In MATLAB, after setting all the parameters appropriately, type `outputImgs_*()` to generate training images. 
 
-Here're some examples for the oneObj data set (28 x 28 pixels): 
+Here're some examples for **the oneObj data set** (28 x 28 pixels): 
 
 <img src="https://github.com/QihongL/mathCognition_RAM/blob/master/demo/oneObj.jpg" width="512">
 
