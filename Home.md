@@ -11,4 +11,4 @@ Here're some examples for **the oneObj data set** (28 x 28 pixels):
 
 To get these images, first, I place the object at the center, then translate that object by a random vector. The random vector has the following distribution. 
 
-<img src="https://github.com/QihongL/mathCognition_RAM/blob/master/demo/randVecDistribution_smpSize2000.jpg" width="800">
+<img src="https://github.com/QihongL/mathCognition_RAM/blob/master/demo/randVecDistribution_smpSize2000.jpg" width="1024">
