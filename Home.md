@@ -24,7 +24,6 @@ The size of the object can be stochastic:
 <img src="https://github.com/QihongL/mathCognition_RAM/blob/master/demo/multiObj_varySize.jpg" width="800">
 
 
----
 There are **two additional distributions** that you can use (for the random vector): 
 
 Elliptical: 
