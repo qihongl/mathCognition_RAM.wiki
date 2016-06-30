@@ -3,7 +3,7 @@
 
 ## genTrainExp:
 
-In MATLAB, after setting all the parameters appropriately, type `outputImgs_*()` to generate training images. 
+In MATLAB, after setting all the parameters appropriately, type `outputImgs()` to generate training images. 
 
 Here're some examples for **the oneObj data set** (28 x 28 pixels): 
 
