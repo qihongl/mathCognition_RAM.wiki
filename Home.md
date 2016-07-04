@@ -30,7 +30,7 @@ There are **two distributions** that you can use (for the random vector):
 
 <img src="https://github.com/QihongL/mathCognition_RAM/blob/master/demo/randVecDistribution_elip_smpSize2000.jpg" width="600">
 
-Note that the previous **uniform-disk** is just a special case of elliptical distribution. 
+Note that the previous **uniform-disk** is just a special case of this elliptical distribution. 
 
 
 2. Rectangular: 
