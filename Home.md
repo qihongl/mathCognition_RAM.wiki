@@ -24,14 +24,16 @@ The size of the object can be stochastic:
 <img src="https://github.com/QihongL/mathCognition_RAM/blob/master/demo/multiObj_varySize.jpg" width="800">
 
 
-There are **two additional distributions** that you can use (for the random vector): 
+There are **two distributions** that you can use (for the random vector): 
 
-Elliptical: 
+1. Elliptical: 
 
 <img src="https://github.com/QihongL/mathCognition_RAM/blob/master/demo/randVecDistribution_elip_smpSize2000.jpg" width="600">
 
+Note that the previous **uniform-disk** is just a special case of elliptical distribution. 
 
-Rectangular: 
+
+2. Rectangular: 
 
 <img src="https://github.com/QihongL/mathCognition_RAM/blob/master/demo/randVecDistribution_rect_smpSize2000.jpg" width="600">
 
