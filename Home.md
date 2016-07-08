@@ -39,6 +39,13 @@ Note that the previous **uniform-disk** is just a special case of this elliptica
 
 
 
+Jul. 8
+
+You can also randomize the number of objects being generated, such that smaller numbers are more likely. Here's the distribution of the random number generator: 
+
+<img src="https://github.com/QihongL/mathCognition_RAM/blob/master/demo/numGenDistribution_samp2000.jpg" width="400">
+
+
 
 
 ## fixate: (under construction)
