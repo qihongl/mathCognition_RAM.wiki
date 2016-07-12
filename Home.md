@@ -39,14 +39,6 @@ Note that the previous **uniform-disk** is just a special case of this elliptica
 
 
 
-Jul. 8
-
-You can also randomize the number of objects being generated, such that smaller numbers are more likely. Here's the distribution of the random number generator: 
-
-<img src="https://github.com/QihongL/mathCognition_RAM/blob/master/demo/numGenDistribution_samp2000.jpg" width="400">
-
-
-
 
 ## fixate: (under construction)
 references: 
@@ -57,3 +49,26 @@ references:
 
 Fixate on the object with the recurrent attention mechanism. 
 
+
+
+## datasets_zipped 
+
+This github repo hosts several datasets for counting related tasks:
+
+[1] oneObj (demo above)
+
+[2] oneObj_big 
+
+Objects from the "oneObj" data set are placed on a larger panel (60 x 60), the magnitude of translation is doubled. Here're some example images: 
+
+<img src="https://github.com/QihongL/mathCognition_RAM/blob/master/demo/oneObj_big.jpg" width="800">
+
+[3] multiObj
+
+There are a random amount of objects in each image (maxNumObj = 5). To capture environmental regularity, smaller numbers are more likely. Here's the distribution of the random number generator that I wrote: 
+
+<img src="https://github.com/QihongL/mathCognition_RAM/blob/master/demo/numGenDistribution_samp2000.jpg" width="400">
+
+Here're some example images: 
+
+<img src="https://github.com/QihongL/mathCognition_RAM/blob/master/demo/multiObj_randNum.jpg" width="800">
