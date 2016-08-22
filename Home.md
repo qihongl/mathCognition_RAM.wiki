@@ -5,6 +5,25 @@
 
 In MATLAB, after setting all the parameters appropriately, type `outputImgs()` to generate training images. 
 
+Here're some parameters that you can set: 
+
+* `numImages`: the number of images you want to generate 
+* `showImg`: show a sample image after the data is generated 
+* `saveImg`: save the data in image format, such as jpg
+* `saveStruct`: save the data as feature vector, which is obtained by unrolling the image matrix. At the end of the vector, the number of object (1 element), and the coordinates of the objects (max_num_obj X 2 element) are attached. 
+* `pattern`: (string) the distribution of the distortion vector 
+* `alignment`: center the object array OR left-align them
+* `max_num_obj`: (int) the maximum number of objects in the image 
+* `obj_radius`: (int) the radius of the object 
+* `varySize`: (bool) randomize the size of the object
+* `frame_ver` & frame_hor: (int) vertical and horizontal length of the image 
+* `frame_boundary`: (int) distance between objects and the boundary of the image, before distortion  
+* `frame_space`: (int) spacing in between each object, before distortion 
+* `distortion_x` & `distortion_y`: (float) horizontal and vertical distortion 
+* frame_rand_vecDistribution: (string) the shape of the distribution of the distortion vector 
+* `supervised`: (bool) indicate that there is a label attached at the end of the image 
+* `numObj_sampling`: (string) the distribution of the number of objects in the image 
+
 Here're some examples for **the oneObj data set** (28 x 28 pixels): 
 
 <img src="https://github.com/QihongL/mathCognition_RAM/blob/master/demo/oneObj.jpg" width="512">
