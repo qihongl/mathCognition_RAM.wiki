@@ -1,6 +1,6 @@
 ## genTrainExp:
 
-In MATLAB, after setting all the parameters appropriately, type `outputImgs()` to generate training images. 
+Under `src/genTrainExp` directory, I have some MATLAB code the generate training images that is suited for the counting task. It should be simple to use: after setting all the parameters appropriately, just run `outputImgs()`. I will automatically save images to a pre-specified directory.
 
 Here're some parameters that you can set: 
 
@@ -21,26 +21,30 @@ Here're some parameters that you can set:
 * `supervised`: (bool) indicate that there is a label attached at the end of the image 
 * `numObj_sampling`: (string) the distribution of the number of objects in the image 
 
-Here're some examples for **the oneObj data set** (28 x 28 pixels): 
+
+<br><br><br>
+##Examples 
+
+Here's a data set called "oneObj": There is only one object in the image. The model's task is to direct its eye and fixate on the object. 
 
 <img src="https://github.com/QihongL/mathCognition_RAM/blob/master/demo/oneObj.jpg" width="512">
 
 
-To get these images, first, I place the object at the center, then translate the location of that object by a random vector. The distribution of the random vector is **uniform over a disk** (see the figure below). Note that when the points are uniform over a disk, the norm will not be uniform, since there are more points on the surrounding region (than the center). 
+When the my code generates these images, first, it places the object at the center, then it translates the location of that object by a random vector. The distribution of the random vector is **uniform over a disk** (see the figure below) with a pre-specified radius. Note that when the points are uniform over a disk, the norm will not be uniform, since there are more points on the surrounding region (than the center). 
 
 <img src="https://github.com/QihongL/mathCognition_RAM/blob/master/demo/randVecDistribution_circle_smpSize2000.jpg" width="600">
 
-
+<br><br>
 Similarly, you can generate images with multiple objects, here's a demo:  
 
 <img src="https://github.com/QihongL/mathCognition_RAM/blob/master/demo/multiObj.jpg" width="800">
 
-The size of the object can be stochastic: 
+The size of the object can be random: 
 
 <img src="https://github.com/QihongL/mathCognition_RAM/blob/master/demo/multiObj_varySize.jpg" width="800">
 
 
-There are **two distributions** that you can use (for the random vector): 
+There are **two distributions** of the random vector that you can use: 
 
 1. Elliptical: 
 
