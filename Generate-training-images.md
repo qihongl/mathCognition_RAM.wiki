@@ -7,7 +7,7 @@ Here're some parameters that you can set:
 * `numImages`: the number of images you want to generate 
 * `showImg`: show a sample image after the data is generated 
 * `saveImg`: save the data in image format, such as jpg
-* `saveStruct`: save the data as feature vector, which is obtained by unrolling the image matrix. At the end of the vector, the number of object (1 element), and the coordinates of the objects (max_num_obj X 2 element) are attached. 
+* `saveStruct`: save the data as feature vector, which is obtained by unrolling the image matrix. At the end of the vector, the number of objects (1 element), and the coordinates of the objects (max_num_obj X 2 element) are attached. 
 * `pattern`: (string) the distribution of the distortion vector 
 * `alignment`: center the object array OR left-align them
 * `max_num_obj`: (int) the maximum number of objects in the image 
@@ -20,6 +20,13 @@ Here're some parameters that you can set:
 * frame_rand_vecDistribution: (string) the shape of the distribution of the distortion vector 
 * `supervised`: (bool) indicate that there is a label attached at the end of the image 
 * `numObj_sampling`: (string) the distribution of the number of objects in the image 
+
+
+## Important note
+* If you turn on `saveStruct`, then the code will save the image as a vector. For example, a 28 x 28 image will be unrolled as a 784 x 1 vector (done by [reshape](http://www.mathworks.com/help/matlab/ref/reshape.html)). To recover the image, you need to do the appropriate reshaping. 
+  
+* If you turn on `supervised`, the code will attach supervised label at the end of the vector. In particular, it will attach the number of objects (one integer) and the coordinates of the objects (2N x 1). Note that N is the **MAX** number of objects. For example, the code might generate an image with 5 objects even though the `max_num_obj` was set to 7. Then the actual coordinates attached is a list of numbers: x_1, x_2, ... x_7, y_1, y_2, ..., y_7. 
+
 
 
 <br><br><br>
