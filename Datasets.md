@@ -5,16 +5,17 @@ This page is under construction. I will post some example images and more detail
 
 This Git repo hosts several datasets for counting-related tasks:
 
-[1] oneObj_centered
+<br><br><br>
+###[1] oneObj_centered
 
 * Each image has one object.  
 
 <br><br><br>
-[2] twoObj_centered
+###[2] twoObj_centered
 
 * Each image has one or two objects, equally likely.  
 
 <br><br><br>
-[3] fourObj_realistic 
+###[3] fourObj_realistic 
 
 * Each image has one to four objects, smaller amount is more likely.  
