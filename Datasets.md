@@ -1,22 +1,20 @@
 
 ## datasets_zipped 
 
+This page is under construction. I will post some example images and more detailed description later. 
+
 This Git repo hosts several datasets for counting-related tasks:
 
-[1] oneObj (demo above)
+[1] oneObj_centered
 
-[2] oneObj_big 
+* Each image has one object.  
 
-The objects from the "oneObj" data set were placed on a larger panel (60 x 60). The magnitude of translation was doubled. Here're some example images: 
+<br><br><br>
+[2] twoObj_centered
 
-<img src="https://github.com/QihongL/mathCognition_RAM/blob/master/demo/oneObj_big.jpg" width="800">
+* Each image has one or two objects, equally likely.  
 
-[3] multiObj
+<br><br><br>
+[3] fourObj_realistic 
 
-The amount of objects in each image is randomized (maxNumObj = 5). To capture the environmental regularity, smaller numbers are more likely. Here's the distribution of the random number generator that I wrote: 
-
-<img src="https://github.com/QihongL/mathCognition_RAM/blob/master/demo/numGenDistribution_samp2000.jpg" width="400">
-
-Here're some example images: 
-
-<img src="https://github.com/QihongL/mathCognition_RAM/blob/master/demo/multiObj_randNum.jpg" width="800">
+* Each image has one to four objects, smaller amount is more likely.  
