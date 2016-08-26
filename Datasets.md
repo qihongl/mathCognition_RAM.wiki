@@ -1,14 +1,14 @@
 
 ## datasets_zipped 
 
-This page is under construction. I will post some example images and more detailed description later. 
+This page is under construction. I will post some example images and more detailed description later. However, you should be able to figure our everything about the dataset by inspecting the parameter file (in the zip folder). 
 
-This Git repo hosts several datasets for counting-related tasks:
-
+Right now, this Git repo hosts several datasets for counting-related tasks:
 <br><br><br>
 ###[1] oneObj_centered
 
 * Each image has one object.  
+* image dimension is 28 x 28 
 
 <br><br><br>
 ###[2] twoObj_centered
